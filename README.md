@@ -1,21 +1,21 @@
-# Python & Pandas Learning
+# Pandas Learning Journey
 
-This repository contains my Python and Pandas practice programs
-while learning Data Analytics---
+This repository contains my Pandas practice programs and notes as I learn data analysis using Python.
 
 ## Topics Covered
 
-### Python
-- Basic Python programs
-- Functions
-- File handling
-- Practice projects
-
 ### Pandas
-- Selecting and Filtering
+
+- Selecting and Filtering Data
 - Adding, Updating and Removing Data
 - Handling Missing Data
 - Sorting and Aggregation
-- Grouping
+- Grouping Data
 
-More topics will be added as I continue learning--
+## Learning Goals
+
+- Improve my Pandas skills
+- Learn data manipulation and analysis
+- Practice with real-world datasets
+
+More topics and projects will be added as I continue learning.
