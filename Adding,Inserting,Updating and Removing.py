@@ -15,9 +15,6 @@ print(df)
 
 df.insert(2,"City",["Ayodhya","Noida","Gurgram","Delhi","Punjab","New Delhi","Haryana","Lucknow","Mumbai","Panipat"])
 print(df)
-
-<<<<<<< HEAD
-=======
 df.loc[9,"City"]="Gurugram"
 print(df)
 
@@ -33,5 +30,5 @@ print(df)
 
 
 
->>>>>>> c4ccd76c9f07c673ee3991832687512bc0147949
+
 
